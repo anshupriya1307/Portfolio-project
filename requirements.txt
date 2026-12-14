@@ -1,5 +1,7 @@
 asgiref==3.9.1
 Django==5.2.5
+gunicorn==27.0.1
 sqlparse==0.5.3
 typing_extensions==4.14.1
 tzdata==2025.2
+whitenoise==6.12.0
