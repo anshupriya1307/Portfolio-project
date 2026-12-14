@@ -23,9 +23,17 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-c)u$^)$1h$yiu6d35d*=jm(j!-#g-3dzuuj4&0kwyup-r4v40z'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+import os
 
-ALLOWED_HOSTS = []
+DEBUG = os.environ.get('DEBUG', 'False') == 'True'
+
+import os
+
+ALLOWED_HOSTS = [
+    '127.0.0.1',
+    'localhost',
+    'portfolio-project-fvbf.onrender.com',
+]
 
 
 # Application definition
